@@ -1,0 +1,11 @@
+name: Flash
+version: '${project.version}'
+main: fr.vakyum.flash.FlashPlugin
+api-version: '1.17'
+authors: [ Thibault Hamard ]
+description: A Paper plugin to manage lights groups easily.
+website: https://vakyum.fr
+commands:
+  flash:
+    description: Gère les groupes de lumières et l'outil de sélection usage.
+    usage: /flash <get|create|on|off>
